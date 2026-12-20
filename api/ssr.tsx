@@ -1,1 +1,1 @@
-export { WidgetComponent } from "../src/bootstrap/widget-ssr-component.tsx";
+export { WidgetComponent } from "../src/bootstrap/ssr/WidgetComponent.tsx";
